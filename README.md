@@ -1,1 +1,2 @@
-Its for android or if you have an emulator you can run it on PC as well
+MUSIC PLAYER FOR BOTH ANDROID AND WINDOWS FOR WINDOWS GO TO LATEST RELEASES
+
