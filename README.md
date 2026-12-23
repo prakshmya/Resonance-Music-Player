@@ -5,7 +5,7 @@ A glassy, modern personal music player. Search songs, follow synced lyrics, buil
 ---
 
 ## 📥 Downloads
-Grab the latest pre-built binaries from (https://github.com/prakshmya/resonance/releases) page:
+Grab the latest pre-built binaries from (https://github.com/prakshmya/resonance-music-player) page:
 
 ---
 
